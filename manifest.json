@@ -1,40 +1,77 @@
 {
-  "version": 1,
+  "version": 2,
   "components": [
     {
       "id": "bootstrap",
-      "version": "0.0.0",
-      "size": 0,
-      "sha256": "",
-      "url": ""
+      "version": "2026.11.29",
+      "size": 33095803,
+      "sha256": "a8f258ab7f34d004c58d82c816040c8829e274ca1d22bcb2dec4b0beaade5be1",
+      "url": "https://github.com/termux/termux-packages/releases/download/bootstrap-2026.11.29-r1%2Bapt.android-7/bootstrap-aarch64.zip",
+      "note": "official Termux bootstrap, prefix patched on-device to com.oc2"
     },
     {
       "id": "runtime",
       "version": "0.0.0",
       "size": 0,
       "sha256": "",
-      "url": ""
+      "url": "",
+      "note": "packaged locally 52MB, hosting pending"
     },
     {
       "id": "backend",
       "version": "0.0.0",
       "size": 0,
       "sha256": "",
-      "url": ""
+      "url": "",
+      "note": "wrapper PREFIX-relocatable, hosting pending"
     },
     {
       "id": "adapter",
       "version": "0.1.0",
-      "size": 178671,
-      "sha256": "7ab55b205c6ee9770ac0c11324e4a6472ddf562aca88c338403da7ea566e4cf8",
-      "url": "https://raw.githubusercontent.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/main/adapter/server.cjs"
+      "files": [
+        {
+          "path": "adapter/server.cjs",
+          "size": 144016,
+          "sha256": "6acedd4275b2b4061a19e2698206082a34dabf8e43aec540f67b4bcbc46597c4",
+          "url": "https://raw.githubusercontent.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/main/adapter/server.cjs"
+        },
+        {
+          "path": "adapter/server-mcp-manager.cjs",
+          "size": 607246,
+          "sha256": "a1943addd94b5045eaca612703df1582d39036068c349003ac15ec0451a881b4",
+          "url": "https://raw.githubusercontent.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/main/adapter/server-mcp-manager.cjs"
+        }
+      ]
     },
     {
       "id": "config-awal",
       "version": "0.1.0",
-      "size": 6143,
-      "sha256": "f8eba131a647665f72c68d7e6d473bcc4be394f7f66973aa48040fea7754029d",
-      "url": "https://raw.githubusercontent.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/main/config-awal/plugins/todo-tools.ts"
+      "files": [
+        {
+          "path": "config-awal/plugins/todo-tools.ts",
+          "size": 7405,
+          "sha256": "6aebf1851e944f928e567afd145564cdd533fec82a50918a7597b57240438629",
+          "url": "https://raw.githubusercontent.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/main/config-awal/plugins/todo-tools.ts"
+        },
+        {
+          "path": "config-awal/plugins/opencode-git-guard.ts",
+          "size": 9302,
+          "sha256": "59fc3f2a258acf0e4250065003d6f7eae0f2a6c84202844a0edd75826fe98c3b",
+          "url": "https://raw.githubusercontent.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/main/config-awal/plugins/opencode-git-guard.ts"
+        },
+        {
+          "path": "config-awal/plugins/franlol_opencode-md-table-formatter.ts",
+          "size": 9852,
+          "sha256": "78d42f26f312a1218c8044f2efb69a4556c16a60e7aa4b84e7e86e50d7116ee2",
+          "url": "https://raw.githubusercontent.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/main/config-awal/plugins/franlol_opencode-md-table-formatter.ts"
+        },
+        {
+          "path": "config-awal/plugins/force-indonesian.ts",
+          "size": 9436,
+          "sha256": "681c7e6b336f2650a121a785170ae7f8124b59307ddfbf7340ca08a49c8321c6",
+          "url": "https://raw.githubusercontent.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/main/config-awal/plugins/force-indonesian.ts"
+        }
+      ]
     }
   ]
 }
