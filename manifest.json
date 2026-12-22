@@ -31,10 +31,10 @@
     },
     {
       "id": "config-awal",
-      "version": "0.0.0",
-      "size": 0,
-      "sha256": "",
-      "url": ""
+      "version": "0.1.0",
+      "size": 6143,
+      "sha256": "f8eba131a647665f72c68d7e6d473bcc4be394f7f66973aa48040fea7754029d",
+      "url": "https://raw.githubusercontent.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/main/config-awal/plugins/todo-tools.ts"
     }
   ]
 }
