@@ -11,9 +11,9 @@
     },
     {
       "id": "runtime",
-      "version": "0.1.0",
-      "size": 54249197,
-      "sha256": "8278f94e1cc135e48af890d034e1c0de35fe180d3e2485aa6d62093696fad074",
+      "version": "0.1.1",
+      "size": 67212216,
+      "sha256": "50caeb6f7503dd8fa2f37f86723b9cc1a9f60d4ab050ff43d9ae442741e7874e",
       "url": "https://github.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/releases/download/components-v0.1.0/runtime-oc2.tar.gz",
       "note": "Node/Python/Git arm64 relocated to com.oc2 prefix, extract to files/usr"
     },
