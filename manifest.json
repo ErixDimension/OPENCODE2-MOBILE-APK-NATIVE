@@ -1,10 +1,40 @@
 {
   "version": 1,
   "components": [
-    {"id": "bootstrap", "version": "0.0.0", "size": 0, "sha256": "", "url": ""},
-    {"id": "runtime", "version": "0.0.0", "size": 0, "sha256": "", "url": ""},
-    {"id": "backend", "version": "0.0.0", "size": 0, "sha256": "", "url": ""},
-    {"id": "adapter", "version": "0.0.0", "size": 0, "sha256": "", "url": ""},
-    {"id": "config-awal", "version": "0.0.0", "size": 0, "sha256": "", "url": ""}
+    {
+      "id": "bootstrap",
+      "version": "0.0.0",
+      "size": 0,
+      "sha256": "",
+      "url": ""
+    },
+    {
+      "id": "runtime",
+      "version": "0.0.0",
+      "size": 0,
+      "sha256": "",
+      "url": ""
+    },
+    {
+      "id": "backend",
+      "version": "0.0.0",
+      "size": 0,
+      "sha256": "",
+      "url": ""
+    },
+    {
+      "id": "adapter",
+      "version": "0.1.0",
+      "size": 178671,
+      "sha256": "7ab55b205c6ee9770ac0c11324e4a6472ddf562aca88c338403da7ea566e4cf8",
+      "url": "https://raw.githubusercontent.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/main/adapter/server.cjs"
+    },
+    {
+      "id": "config-awal",
+      "version": "0.0.0",
+      "size": 0,
+      "sha256": "",
+      "url": ""
+    }
   ]
 }
