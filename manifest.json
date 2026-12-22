@@ -19,11 +19,11 @@
     },
     {
       "id": "backend",
-      "version": "0.0.0",
-      "size": 0,
-      "sha256": "",
-      "url": "",
-      "note": "wrapper PREFIX-relocatable; hosting via Release pending credential-clean proof of binary"
+      "version": "0.1.0",
+      "size": 68284073,
+      "sha256": "fb14f203b2ac26c1dd16fe513c95dc46652a2d14f344f8c5940c6318d32df91a",
+      "url": "https://github.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/releases/download/components-v0.1.0/backend-oc2.tar.gz",
+      "note": "opencode2 wrapper+bin+libopentui, extract to files/usr/libexec/opencode2"
     },
     {
       "id": "adapter",
