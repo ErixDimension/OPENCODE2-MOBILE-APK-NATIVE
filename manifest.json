@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "components": [
+    {"id": "bootstrap", "version": "0.0.0", "size": 0, "sha256": "", "url": ""},
+    {"id": "runtime", "version": "0.0.0", "size": 0, "sha256": "", "url": ""},
+    {"id": "backend", "version": "0.0.0", "size": 0, "sha256": "", "url": ""},
+    {"id": "adapter", "version": "0.0.0", "size": 0, "sha256": "", "url": ""},
+    {"id": "config-awal", "version": "0.0.0", "size": 0, "sha256": "", "url": ""}
+  ]
+}
