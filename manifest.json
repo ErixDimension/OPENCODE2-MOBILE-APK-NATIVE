@@ -27,7 +27,7 @@
     },
     {
       "id": "adapter",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "files": [
         {
           "path": "adapter/server-fs-policy.cjs",
@@ -154,6 +154,24 @@
           "size": 18822,
           "sha256": "3d8423c9826b4a5366d275798fa887e52582af4bb5ec0b6f614e839d8350d8f1",
           "url": "https://raw.githubusercontent.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/main/adapter/transcript-store.cjs"
+        },
+        {
+          "path": "adapter/node_modules/semver/semver.js",
+          "size": 50153,
+          "sha256": "3d631b764bc78666249440c568920093e7677e27a86522210506d4048bf997f2",
+          "url": "https://raw.githubusercontent.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/main/adapter/node_modules/semver/semver.js"
+        },
+        {
+          "path": "adapter/node_modules/semver/package.json",
+          "size": 945,
+          "sha256": "03f32b666a4074f1ffce42e34e995cb17b5115adacf6377f48ad9485684aea6e",
+          "url": "https://raw.githubusercontent.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/main/adapter/node_modules/semver/package.json"
+        },
+        {
+          "path": "adapter/node_modules/semver/LICENSE",
+          "size": 765,
+          "sha256": "4ec3d4c66cd87f5c8d8ad911b10f99bf27cb00cdfcff82621956e379186b016b",
+          "url": "https://raw.githubusercontent.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/main/adapter/node_modules/semver/LICENSE"
         }
       ]
     },
