@@ -27,8 +27,116 @@
     },
     {
       "id": "adapter",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "files": [
+        {
+          "path": "adapter/server-fs-policy.cjs",
+          "size": 5960,
+          "sha256": "4c2b084a8b0f68a7606010a54b5a3c2bada1d620f21a58cafd9c781bc800a4dc",
+          "url": "https://raw.githubusercontent.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/main/adapter/server-fs-policy.cjs"
+        },
+        {
+          "path": "adapter/server-mcp-apply.cjs",
+          "size": 41472,
+          "sha256": "40264856881dec699ade2c3b901cf1a8d0311c64f4ae38eccb5201cffbd644ed",
+          "url": "https://raw.githubusercontent.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/main/adapter/server-mcp-apply.cjs"
+        },
+        {
+          "path": "adapter/server-mcp-config-decision-consumer.cjs",
+          "size": 5062,
+          "sha256": "eb6bb17c5cf4c4de452b4882c5ca9a4c3877dc0bf8864acb22f7785e455a06df",
+          "url": "https://raw.githubusercontent.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/main/adapter/server-mcp-config-decision-consumer.cjs"
+        },
+        {
+          "path": "adapter/server-mcp-config-integration.cjs",
+          "size": 4136,
+          "sha256": "81c3a51daae55a03967740459829e16f6c47bf60055a2c31751e3bc2fcc63216",
+          "url": "https://raw.githubusercontent.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/main/adapter/server-mcp-config-integration.cjs"
+        },
+        {
+          "path": "adapter/server-mcp-lifecycle.cjs",
+          "size": 34863,
+          "sha256": "b49fff4f46667d796092a06c1004bb5cd9cb56db9b20198631f565c0f1943258",
+          "url": "https://raw.githubusercontent.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/main/adapter/server-mcp-lifecycle.cjs"
+        },
+        {
+          "path": "adapter/server-mcp-manager.cjs",
+          "size": 607246,
+          "sha256": "a1943addd94b5045eaca612703df1582d39036068c349003ac15ec0451a881b4",
+          "url": "https://raw.githubusercontent.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/main/adapter/server-mcp-manager.cjs"
+        },
+        {
+          "path": "adapter/server-mcp-operations.cjs",
+          "size": 59628,
+          "sha256": "6665dda2682b61cea58d3c0681e08eb67e5cb1be97553fa2cbe1f9fe40908902",
+          "url": "https://raw.githubusercontent.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/main/adapter/server-mcp-operations.cjs"
+        },
+        {
+          "path": "adapter/server-mcp-registry.cjs",
+          "size": 31219,
+          "sha256": "9ac2291bef9fef7c95ff485ddcce5a3ad560d108a26223b4ffc8bc32501d152c",
+          "url": "https://raw.githubusercontent.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/main/adapter/server-mcp-registry.cjs"
+        },
+        {
+          "path": "adapter/server-mcp-repair-executor.cjs",
+          "size": 11770,
+          "sha256": "72309884fe23429284d547f348374bf228d61ab642ede113576b7cd6d7084ed0",
+          "url": "https://raw.githubusercontent.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/main/adapter/server-mcp-repair-executor.cjs"
+        },
+        {
+          "path": "adapter/server-mcp-repair-journal.cjs",
+          "size": 4298,
+          "sha256": "34f16f64aec58e9e70573b618b1e164a44a83b21eeb5b62f35a97623f6b74366",
+          "url": "https://raw.githubusercontent.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/main/adapter/server-mcp-repair-journal.cjs"
+        },
+        {
+          "path": "adapter/server-mcp-swap.cjs",
+          "size": 17637,
+          "sha256": "ea8d1277f7b0ae8d9d8bc018e7376c05b8f46bf3b01503370db54890ce940388",
+          "url": "https://raw.githubusercontent.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/main/adapter/server-mcp-swap.cjs"
+        },
+        {
+          "path": "adapter/server-mcp-swap.executor-candidate.v7.cjs",
+          "size": 32288,
+          "sha256": "0b15875afec801ed9c9364002e0181b03169da1aaf6bc5aca4351f2858fefc99",
+          "url": "https://raw.githubusercontent.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/main/adapter/server-mcp-swap.executor-candidate.v7.cjs"
+        },
+        {
+          "path": "adapter/server-mcp-swap.executor-candidate.v8.cjs",
+          "size": 49195,
+          "sha256": "9c87e9e39ff54a215fffa3ba1ca334994b2af0517c85000b767f36ace02a8ff0",
+          "url": "https://raw.githubusercontent.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/main/adapter/server-mcp-swap.executor-candidate.v8.cjs"
+        },
+        {
+          "path": "adapter/server-mcp-swap.hardened.cjs",
+          "size": 10976,
+          "sha256": "1e59bfcc8a4d95a0b468338f9c6645856bf03169dd265d76505076b20a8f4226",
+          "url": "https://raw.githubusercontent.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/main/adapter/server-mcp-swap.hardened.cjs"
+        },
+        {
+          "path": "adapter/server-mcp-transaction-history.cjs",
+          "size": 7625,
+          "sha256": "dc58d2ffdb6b859abf4fa9177e1b47956425959a935f2a30746a684a60e1358a",
+          "url": "https://raw.githubusercontent.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/main/adapter/server-mcp-transaction-history.cjs"
+        },
+        {
+          "path": "adapter/server-mcp-updates.cjs",
+          "size": 6404,
+          "sha256": "2b75a23cc24e758ec4b1cf7bf90091d2f878d5e5f36e386d7d2a173ea4345016",
+          "url": "https://raw.githubusercontent.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/main/adapter/server-mcp-updates.cjs"
+        },
+        {
+          "path": "adapter/server-phantom-manager.cjs",
+          "size": 3015,
+          "sha256": "41aad67a65d05cee551b8477c816e4fbbcaa9132d622bcd580cfe85a4c1123f3",
+          "url": "https://raw.githubusercontent.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/main/adapter/server-phantom-manager.cjs"
+        },
+        {
+          "path": "adapter/server-provider-manager.cjs",
+          "size": 27988,
+          "sha256": "a6e05c94286e2042fdaef3758919c76574a4d2cb49570d057ce414a7db25e92c",
+          "url": "https://raw.githubusercontent.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/main/adapter/server-provider-manager.cjs"
+        },
         {
           "path": "adapter/server.cjs",
           "size": 144016,
@@ -36,10 +144,16 @@
           "url": "https://raw.githubusercontent.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/main/adapter/server.cjs"
         },
         {
-          "path": "adapter/server-mcp-manager.cjs",
-          "size": 607246,
-          "sha256": "a1943addd94b5045eaca612703df1582d39036068c349003ac15ec0451a881b4",
-          "url": "https://raw.githubusercontent.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/main/adapter/server-mcp-manager.cjs"
+          "path": "adapter/sse-parser.cjs",
+          "size": 1605,
+          "sha256": "29a213cff01d61da67eab7431eb4140af9d5561c8ba1a288e65842a8aee294e0",
+          "url": "https://raw.githubusercontent.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/main/adapter/sse-parser.cjs"
+        },
+        {
+          "path": "adapter/transcript-store.cjs",
+          "size": 18822,
+          "sha256": "3d8423c9826b4a5366d275798fa887e52582af4bb5ec0b6f614e839d8350d8f1",
+          "url": "https://raw.githubusercontent.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/main/adapter/transcript-store.cjs"
         }
       ]
     },
