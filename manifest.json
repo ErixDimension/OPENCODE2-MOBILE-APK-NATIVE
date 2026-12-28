@@ -207,11 +207,11 @@
     }
   ],
   "app": {
-    "versionCode": 352,
-    "versionName": "0.12.320",
-    "url": "https://github.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/releases/download/v0.12.320/OpenCode2Mobile-0.12.320.apk",
-    "sha256": "15d6be1dd8aa381e25865b8df15c77751f456256031f36df7c2d68a81d13a913",
+    "versionCode": 354,
+    "versionName": "0.12.322",
+    "url": "https://github.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/releases/download/v0.12.322/OpenCode2Mobile-0.12.322.apk",
+    "sha256": "dfefdf762bd7801b8cb94fa235b1d85f1275c827884543f52c3451aa0a73e1e0",
     "size": 157651955,
-    "notes": "Engines catalog, REA, silent update, background jobs."
+    "notes": "REA full native Bionic."
   }
 }
