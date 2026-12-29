@@ -207,12 +207,12 @@
     }
   ],
   "app": {
-    "versionCode": 388,
-    "versionName": "0.12.356",
+    "versionCode": 389,
+    "versionName": "0.12.357",
     "size": 157701299,
-    "sha256": "b5f56d1b16502947fd7e2ad5331afaed6d66106875fdac5c2a90fab9972d61d7",
-    "url": "https://github.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/releases/download/v0.12.356/OpenCode2Mobile-0.12.356.apk",
+    "sha256": "bf24e98982c3b87d9ad0062212a02255ee7543031f553f8ec41a02da2612521d",
+    "url": "https://github.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/releases/download/v0.12.357/OpenCode2Mobile-0.12.357.apk",
     "forced": false,
-    "notes": "Streaming: load earlier 4 screens pull/tap, reading lock exact bottom, Jump 0.5s on scroll down, buffered smooth streaming. Optional update: Later / Update now."
+    "notes": "Fix 356: fast scroll hard-stops at top before pull, load-earlier text below session panel, Jump above thinking panel auto-adjusts. Optional update: Later / Update now."
   }
 }
