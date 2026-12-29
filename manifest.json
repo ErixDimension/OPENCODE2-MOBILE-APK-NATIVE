@@ -207,11 +207,12 @@
     }
   ],
   "app": {
-    "versionCode": 384,
-    "versionName": "0.12.352",
-    "url": "https://github.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/releases/download/v0.12.352/OpenCode2Mobile-0.12.352.apk",
-    "sha256": "0cb262fda1d246823f08cfb2c77ec3d947b3efad1689a88d73f2df012adfcc96",
-    "size": 157684915,
-    "notes": "Update pas buka/restart: popup bawah intro Nanti/Perbarui, unduh background, Pasang timpa. Katalog kartu intro/restart."
+    "versionCode": 385,
+    "versionName": "0.12.353",
+    "forced": false,
+    "url": "https://github.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/releases/download/v0.12.353/OpenCode2Mobile-0.12.353.apk",
+    "sha256": "39389baf6e619926d83812d7e05575f341b6054eb05cdbb39d86567c63712fb6",
+    "size": 157701299,
+    "notes": "Update in intro below logo. Optional Later/Update now; forced major updates show Update now only."
   }
 }
