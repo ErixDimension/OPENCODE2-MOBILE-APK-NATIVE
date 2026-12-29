@@ -207,11 +207,11 @@
     }
   ],
   "app": {
-    "versionCode": 354,
-    "versionName": "0.12.322",
-    "url": "https://github.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/releases/download/v0.12.322/OpenCode2Mobile-0.12.322.apk",
-    "sha256": "dfefdf762bd7801b8cb94fa235b1d85f1275c827884543f52c3451aa0a73e1e0",
-    "size": 157651955,
-    "notes": "REA full native Bionic."
+    "versionCode": 381,
+    "versionName": "0.12.349",
+    "url": "https://github.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/releases/download/v0.12.349/OpenCode2Mobile-0.12.349.apk",
+    "sha256": "1c4c86acf74e98a8606bdfe76bf676cd046b2f43cd69f384ae0356b6abf81469",
+    "size": 157684915,
+    "notes": "Kartu dicabut katalog uninstall diam-diam. Popup pembaruan bawah intro."
   }
 }
