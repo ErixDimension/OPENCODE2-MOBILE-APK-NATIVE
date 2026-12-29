@@ -207,12 +207,12 @@
     }
   ],
   "app": {
-    "versionCode": 389,
-    "versionName": "0.12.357",
+    "versionCode": 390,
+    "versionName": "0.12.358",
     "size": 157701299,
-    "sha256": "bf24e98982c3b87d9ad0062212a02255ee7543031f553f8ec41a02da2612521d",
-    "url": "https://github.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/releases/download/v0.12.357/OpenCode2Mobile-0.12.357.apk",
+    "sha256": "d63777f39b17a19343c363d68b25737347aa9bcc4e1fb48ca80a866857a5fbdf",
+    "url": "https://github.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/releases/download/v0.12.358/OpenCode2Mobile-0.12.358.apk",
     "forced": false,
-    "notes": "Fix 356: fast scroll hard-stops at top before pull, load-earlier text below session panel, Jump above thinking panel auto-adjusts. Optional update: Later / Update now."
+    "notes": "Fix flickering ghost + scroll mentok atas native lalu tarik sendiri; Jump to latest langsung jump. Buffer streaming smooth unchanged. Optional update: Later / Update now."
   }
 }
