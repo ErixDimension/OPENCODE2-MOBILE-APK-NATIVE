@@ -207,11 +207,11 @@
     }
   ],
   "app": {
-    "versionCode": 381,
-    "versionName": "0.12.349",
-    "url": "https://github.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/releases/download/v0.12.349/OpenCode2Mobile-0.12.349.apk",
-    "sha256": "1c4c86acf74e98a8606bdfe76bf676cd046b2f43cd69f384ae0356b6abf81469",
+    "versionCode": 384,
+    "versionName": "0.12.352",
+    "url": "https://github.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/releases/download/v0.12.352/OpenCode2Mobile-0.12.352.apk",
+    "sha256": "0cb262fda1d246823f08cfb2c77ec3d947b3efad1689a88d73f2df012adfcc96",
     "size": 157684915,
-    "notes": "Kartu dicabut katalog uninstall diam-diam. Popup pembaruan bawah intro."
+    "notes": "Update pas buka/restart: popup bawah intro Nanti/Perbarui, unduh background, Pasang timpa. Katalog kartu intro/restart."
   }
 }
