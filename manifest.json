@@ -207,12 +207,12 @@
     }
   ],
   "app": {
-    "versionCode": 390,
-    "versionName": "0.12.358",
-    "size": 157701299,
-    "sha256": "d63777f39b17a19343c363d68b25737347aa9bcc4e1fb48ca80a866857a5fbdf",
-    "url": "https://github.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/releases/download/v0.12.358/OpenCode2Mobile-0.12.358.apk",
+    "versionCode": 391,
+    "versionName": "0.12.359",
     "forced": false,
-    "notes": "Fix flickering ghost + scroll mentok atas native lalu tarik sendiri; Jump to latest langsung jump. Buffer streaming smooth unchanged. Optional update: Later / Update now."
+    "url": "https://github.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/releases/download/v0.12.359/OpenCode2Mobile-0.12.359.apk",
+    "sha256": "b6891c7e2ebf460762d362a1eafa22106a547ffa67cd0f7caaeea5bf3e4ca7c8",
+    "size": 157701299,
+    "notes": "Update in intro below logo. Optional Later/Update now; forced major updates show Update now only."
   }
 }
