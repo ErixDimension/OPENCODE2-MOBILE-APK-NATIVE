@@ -207,11 +207,11 @@
     }
   ],
   "app": {
-    "versionCode": 394,
-    "versionName": "0.12.362",
+    "versionCode": 395,
+    "versionName": "0.12.363",
     "forced": false,
-    "url": "https://github.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/releases/download/v0.12.362/OpenCode2Mobile-0.12.362.apk",
-    "sha256": "b0ddc646ebfc80a7abe83ae750878511b86d5912c6938c353529853005536a9c",
+    "url": "https://github.com/ErixDimension/OPENCODE2-MOBILE-APK-NATIVE/releases/download/v0.12.363/OpenCode2Mobile-0.12.363.apk",
+    "sha256": "2c47de443beaca42c6002f4d3c776c0ae93fe553b0b9adab43fee67ab05482d5",
     "size": 157701299,
     "notes": "Update in intro below logo. Optional Later/Update now; forced major updates show Update now only."
   }
